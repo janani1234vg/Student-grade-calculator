@@ -44,6 +44,6 @@ Grade: Fail
 ```
 
 ## Output Screenshot
-![Output Screenshot](# Student Grade Calculator
+![Output Screenshot](Screenshot 2026-12-28 203158.png)
 
 
