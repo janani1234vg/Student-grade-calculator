@@ -1,0 +1,88 @@
+JAVA CODE
+
+import java.util.Scanner;
+
+public class GradeCalculator {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of students: ");
+        int n = sc.nextInt();
+
+        for (int i = 1; i <= n; i++) {
+            int total = 0;
+
+            System.out.println("\nStudent " + i);
+            System.out.println("Enter marks for 5 subjects:");
+
+            for (int j = 1; j <= 5; j++) {
+                int mark = sc.nextInt();
+                total += mark;
+            }
+
+            double percentage = total / 5.0;
+
+            System.out.println("Total: " + total);
+            System.out.println("Percentage: " + percentage);
+
+            if (percentage >= 90)
+                System.out.println("Grade: A");
+            else if (percentage >= 75)
+                System.out.println("Grade: B");
+            else if (percentage >= 50)
+                System.out.println("Grade: C");
+            else
+                System.out.println("Grade: Fail");
+        }
+
+        sc.close();
+    }
+}
+
+#SAMPLE OUTPUT
+
+Enter number of students: 4
+
+Student 1
+Enter marks for 5 subjects:
+95
+92
+90
+96
+94
+Total: 467
+Percentage: 93.4
+Grade: A
+
+Student 2
+Enter marks for 5 subjects:
+80
+85
+75
+90
+80
+Total: 410
+Percentage: 82.0
+Grade: B
+
+Student 3
+Enter marks for 5 subjects:
+60
+55
+65
+50
+70
+Total: 300
+Percentage: 60.0
+Grade: C
+
+Student 4
+Enter marks for 5 subjects:
+30
+40
+35
+45
+25
+Total: 175
+Percentage: 35.0
+Grade: Fail
